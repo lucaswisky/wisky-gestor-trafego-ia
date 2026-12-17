@@ -12,9 +12,11 @@ Skill e tarefas de gestão de tráfego com IA — o padrão que o Lucas Wisky ap
 | `docs/padrao-teste-criativo.md` | Padrão de teste de criativo ABO clássica e CBO Test, na íntegra. |
 | `docs/pre-escala.md` | Pré-escala e escala: o que está confirmado e o que não é fórmula fechada. |
 | `docs/otimizacao.md` | Leitura diária, regra dos 20%, voltar 2 casas e a regra de pausa do CBO. |
+| `docs/war.md` | WAR — funil de conteúdo para negócio local: 2 fases, raio de geolocalização, verba 70/30, métricas e nomenclatura. |
 | `tarefas/checklist-subir-teste.md` | Checklist para subir um teste de criativo do zero. |
 | `tarefas/checklist-leitura-diaria.md` | Checklist da leitura diária das campanhas. |
 | `tarefas/checklist-otimizacao.md` | Checklist de otimização pós-teste. |
+| `tarefas/checklist-war.md` | Checklist para subir e operar o WAR (negócio local). |
 | `tarefas/desafio-prospeccao.md` | Desafio de prospecção de 30 dias para fechar clientes de gestão de tráfego. |
 
 ## Como usar
@@ -30,7 +32,8 @@ Skill e tarefas de gestão de tráfego com IA — o padrão que o Lucas Wisky ap
 2. **Nunca crie nada sem aprovação.** Apresente campanha, conjuntos, anúncios, verbas, copy e UTMs exatos e espere o "pode criar".
 3. **Nunca prometa resultado.** Não prometa ROAS, vendas, CPA ou aprovação de anúncio.
 4. **1 anúncio por conjunto, sempre, no teste.** Isolar a variável é o ponto do teste.
-5. **Toda campanha que for rodar tem parâmetros de URL.** Nenhum anúncio fica sem UTM.
+5. **Toda campanha que for rodar tem parâmetros de URL.** Nenhum anúncio fica sem UTM. Exceção: funil de conteúdo para perfil (WAR) — UTM só com destino externo.
+6. **Um perfil por conta de anúncios, nunca mais de um.** Exceção: aquecimento de conta.
 
 ## O modelo de negócio
 

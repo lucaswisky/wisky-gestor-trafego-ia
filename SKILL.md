@@ -16,7 +16,9 @@
 2. **Nunca crie nada sem aprovação.** Apresente campanha, conjuntos, anúncios, verbas, copy e UTMs exatos e espere o "pode criar".
 3. **Nunca prometa resultado.** Não prometa ROAS, vendas, CPA ou aprovação de anúncio.
 4. **1 anúncio por conjunto, sempre, no teste.** Isolar a variável é o ponto do teste. O formato com 2 anúncios por conjunto (`1>4>2`) não é usado.
-5. **Toda campanha que for rodar tem parâmetros de URL.** Nenhum anúncio fica sem UTM (ver seção 7).
+5. **Toda campanha que for rodar tem parâmetros de URL.** Nenhum anúncio fica sem UTM (ver seção 7). **Exceção:** funil de conteúdo para perfil (WAR e demais funis de conteúdo) — UTM só quando houver destino externo (site, cardápio digital, página de agendamento). Ver `docs/war.md`.
+
+6. **Um perfil por conta de anúncios, nunca mais de um.** A conta ganha inteligência conforme anuncia e misturar perfis cruza os aprendizados. Na mesma BM pode haver vários perfis. **Exceção:** aquecimento de conta pode usar perfis diferentes, com verba baixa e por um tempo; depois do aquecimento, não voltar naquele perfil.
 
 ## 2. Dados obrigatórios — pergunte se faltar qualquer um
 
@@ -30,6 +32,8 @@
 - Número do teste (cada teste novo tem um número novo, nunca repetido)
 
 ## 3. Qual formato usar
+
+Primeiro, a decisão de fundo: **venda direta** (infoproduto/conversão) usa os formatos de teste abaixo. **Negócio local** usa o **WAR** — funil de conteúdo de 2 fases com raio de geolocalização (ver seção 11 e `docs/war.md`).
 
 | Formato | Estrutura | Quando usar |
 |---|---|---|
@@ -122,7 +126,11 @@ Mapeamento: source = rede (Meta) · campaign = nome + ID da campanha · medium =
 
 Ver `docs/pre-escala.md`. Resumo: só entra na pré-escala quem **vendeu no teste**. A campanha usa o emoji **🏆**, nunca número de teste. O nome do anúncio empilha o histórico. O formato e a verba exata de entrada **não são fórmula fechada** — já apareceu em ABO e em CBO. Pergunte antes de montar; nunca assuma um dos dois.
 
-## 11. Exemplo completo preenchido (exemplo — não copiar os dados)
+## 11. WAR — negócio local (funil de conteúdo de 2 fases)
+
+Ver `docs/war.md` e o checklist em `tarefas/checklist-war.md`. Resumo: negócio local é sempre **WAR** — o nome vem do jogo WAR, conquista de território; aqui, o território são os raios de geolocalização ao redor do negócio. **Fase 1 (atração)** sobe pelo Meta Business Suite, objetivo "Atraia mais visitas e seguidores para a página", conteúdo de meio de funil viral, nome automático da Meta. **Fase 2 (qualificação com oferta escondida)** sobe no Gerenciador de Anúncios: objetivo Engajamento, **ABO nunca CBO**, meta ThruPlay, público seguidores + video view 50% com Advantage+ desativado e "usar como sugestão" desmarcado. Verba **70% atração / 30% qualificação**, piso R$ 600/mês, recomendado R$ 1.000/mês. Raio inicial **5 km** (cidade pequena, 3 km), aumentando **1 km** quando a frequência da atração passar de 3–4. Custo por seguidor bom: **R$ 1**; acima de R$ 2, troca o criativo.
+
+## 12. Exemplo completo preenchido (exemplo — não copiar os dados)
 
 Teste ABO, ticket R$37, 8 criativos em vídeo, público ABERTO, subida em 07/10/26:
 
@@ -131,7 +139,7 @@ Teste ABO, ticket R$37, 8 criativos em vídeo, público ABERTO, subida em 07/10/
 - **Anúncios:** `4️⃣3️⃣ 01 - {nome do criativo} [ABO 1>08>1 - TESTE DE CRIATIVO - ABERTO] - 07/10/26`
 - **Verba:** R$37/conjunto/dia (1 ticket, pois R$37 ≤ R$50) → R$296/dia no total.
 
-## 12. O que a IA nunca faz com este padrão
+## 13. O que a IA nunca faz com este padrão
 
 - Simplificar `1>08>1` para `1>8>1`, cortar sufixo de nome ou data.
 - Criar 2 anúncios por conjunto, ou número ímpar de conjuntos na ABO.
@@ -139,3 +147,13 @@ Teste ABO, ticket R$37, 8 criativos em vídeo, público ABERTO, subida em 07/10/
 - Deixar anúncio sem UTM, usar "Saiba mais", ligar Advantage+ ou criativo gerado por IA.
 - Criar ou publicar sem o plano exato aprovado.
 - Prometer ROAS, vendas, CPA ou aprovação de anúncio.
+
+- No WAR: subir a atração pelo Gerenciador ou a qualificação pela Business Suite; deixar o objetivo automático da Meta na fase 1; usar CBO na fase 2; deixar Advantage+ ligado ou "usar como sugestão" marcado no público da fase 2; mostrar a fase 2 para quem não viu a fase 1; usar música com direitos autorais no tráfego; misturar dois perfis na mesma conta de anúncios; pausar o "garanhão" (seguidor abaixo de R$ 1) para testar criativo novo. Lista completa em `docs/war.md`, seção 11.
+
+## 14. Colunas padrão de análise — tráfego direto
+
+A leitura de tráfego direto (teste de criativo, pré-escala e escala) usa o preset de colunas **"Tráfego direto"** no Gerenciador, nesta ordem: Resultado, Custo por resultado, ROAS, Valor gasto, Orçamento diário, CPM, Impressões, Hook rate, CPC, CTR, Cliques, Custo por page view, Connect Rate, Quantidade de visualização da página de destino, Custo por Início de finalização de compra, ICR, Quantidade Início de finalização de compra, Taxa de Conversão de checkout, Taxa de conversão geral.
+
+Cinco são métricas personalizadas (porcentagem): **Hook rate** = vídeo 3s ÷ impressões; **Connect Rate** = page views ÷ cliques no link; **ICR** = inícios de checkout ÷ page views; **Taxa de Conversão de checkout** = compras ÷ inícios de checkout; **Taxa de conversão geral** = compras ÷ page views.
+
+Detalhe completo — nomes exatos na Meta, como aplicar numa conta nova e armadilhas (preset/métricas não compartilhados entre contas; contexto de BM pode esconder as personalizadas) — em `docs/colunas-trafego-direto.md`. Ao analisar tráfego direto, ler pelas métricas desse modelo, na ordem dele.
