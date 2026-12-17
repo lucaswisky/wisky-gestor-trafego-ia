@@ -33,7 +33,7 @@
 
 ## 3. Qual formato usar
 
-Primeiro, a decisão de fundo: **venda direta** (infoproduto/conversão) usa os formatos de teste abaixo. **Negócio local** usa o **WAR** — funil de conteúdo de 2 fases com raio de geolocalização (ver seção 11 e `docs/war.md`).
+Primeiro, a decisão de fundo: **venda direta** (infoproduto/conversão) usa os formatos de teste abaixo. **Negócio local** usa o **WAR** — funil de conteúdo de 2 fases com raio de geolocalização (ver seção 11 e `docs/war.md`). **Perfil pequeno** (menos de 5 mil seguidores; 5–10 mil continua aqui) usa o **Funil Pão com Ovo** — o mesmo funil de 2 fases, sem raio (ver seção 12 e `docs/funil-pao-com-ovo.md`). Quem decide a saída para o funil de 3 fases é a verba: abaixo de R$ 2.000/mês, é 2 fases.
 
 | Formato | Estrutura | Quando usar |
 |---|---|---|
@@ -130,7 +130,11 @@ Ver `docs/pre-escala.md`. Resumo: só entra na pré-escala quem **vendeu no test
 
 Ver `docs/war.md` e o checklist em `tarefas/checklist-war.md`. Resumo: negócio local é sempre **WAR** — o nome vem do jogo WAR, conquista de território; aqui, o território são os raios de geolocalização ao redor do negócio. **Fase 1 (atração)** sobe pelo Meta Business Suite, objetivo "Atraia mais visitas e seguidores para a página", conteúdo de meio de funil viral, nome automático da Meta. **Fase 2 (qualificação com oferta escondida)** sobe no Gerenciador de Anúncios: objetivo Engajamento, **ABO nunca CBO**, meta ThruPlay, público seguidores + video view 50% com Advantage+ desativado e "usar como sugestão" desmarcado. Verba **70% atração / 30% qualificação**, piso R$ 600/mês, recomendado R$ 1.000/mês. Raio inicial **5 km** (cidade pequena, 3 km), aumentando **1 km** quando a frequência da atração passar de 3–4. Custo por seguidor bom: **R$ 1**; acima de R$ 2, troca o criativo.
 
-## 12. Exemplo completo preenchido (exemplo — não copiar os dados)
+## 12. Funil Pão com Ovo — perfil pequeno (funil de conteúdo de 2 fases)
+
+Ver `docs/funil-pao-com-ovo.md` e o checklist em `tarefas/checklist-funil-pao-com-ovo.md`. Resumo: perfil com menos de 5 mil seguidores usa o **Funil Pão com Ovo**; de 5 a 10 mil continua nele — quem decide a saída para o funil de 3 fases é a **verba** (abaixo de **R$ 2.000/mês**, é 2 fases). É a mesma mecânica do WAR, sem o raio de geolocalização: **fase 1 (atração)** no Meta Business Suite, objetivo "Atraia mais visitas e seguidores para a página", conteúdo de meio de funil viral, nome automático da Meta; **fase 2 (qualificação com oferta escondida)** no Gerenciador de Anúncios, objetivo Engajamento, **ABO nunca CBO**, meta ThruPlay, público seguidores + video view 50% com Advantage+ desativado e "usar como sugestão" desmarcado. Verba **70% atração / 30% qualificação**, piso R$ 600/mês, recomendado R$ 1.000/mês. Custo por seguidor bom: **R$ 1**; acima de R$ 2, troca o criativo.
+
+## 13. Exemplo completo preenchido (exemplo — não copiar os dados)
 
 Teste ABO, ticket R$37, 8 criativos em vídeo, público ABERTO, subida em 07/10/26:
 
@@ -139,7 +143,7 @@ Teste ABO, ticket R$37, 8 criativos em vídeo, público ABERTO, subida em 07/10/
 - **Anúncios:** `4️⃣3️⃣ 01 - {nome do criativo} [ABO 1>08>1 - TESTE DE CRIATIVO - ABERTO] - 07/10/26`
 - **Verba:** R$37/conjunto/dia (1 ticket, pois R$37 ≤ R$50) → R$296/dia no total.
 
-## 13. O que a IA nunca faz com este padrão
+## 14. O que a IA nunca faz com este padrão
 
 - Simplificar `1>08>1` para `1>8>1`, cortar sufixo de nome ou data.
 - Criar 2 anúncios por conjunto, ou número ímpar de conjuntos na ABO.
@@ -148,9 +152,9 @@ Teste ABO, ticket R$37, 8 criativos em vídeo, público ABERTO, subida em 07/10/
 - Criar ou publicar sem o plano exato aprovado.
 - Prometer ROAS, vendas, CPA ou aprovação de anúncio.
 
-- No WAR: subir a atração pelo Gerenciador ou a qualificação pela Business Suite; deixar o objetivo automático da Meta na fase 1; usar CBO na fase 2; deixar Advantage+ ligado ou "usar como sugestão" marcado no público da fase 2; mostrar a fase 2 para quem não viu a fase 1; usar música com direitos autorais no tráfego; misturar dois perfis na mesma conta de anúncios; pausar o "garanhão" (seguidor abaixo de R$ 1) para testar criativo novo. Lista completa em `docs/war.md`, seção 11.
+- Nos funis de conteúdo (WAR e Pão com Ovo): subir a atração pelo Gerenciador ou a qualificação pela Business Suite; deixar o objetivo automático da Meta na fase 1; usar CBO na fase 2; deixar Advantage+ ligado ou "usar como sugestão" marcado no público da fase 2; mostrar a fase 2 para quem não viu a fase 1; usar música com direitos autorais no tráfego; misturar dois perfis na mesma conta de anúncios; pausar o "garanhão" (seguidor abaixo de R$ 1) para testar criativo novo. Listas completas em `docs/war.md`, seção 11, e `docs/funil-pao-com-ovo.md`, seção 10.
 
-## 14. Colunas padrão de análise — tráfego direto
+## 15. Colunas padrão de análise — tráfego direto
 
 A leitura de tráfego direto (teste de criativo, pré-escala e escala) usa o preset de colunas **"Tráfego direto"** no Gerenciador, nesta ordem: Resultado, Custo por resultado, ROAS, Valor gasto, Orçamento diário, CPM, Impressões, Hook rate, CPC, CTR, Cliques, Custo por page view, Connect Rate, Quantidade de visualização da página de destino, Custo por Início de finalização de compra, ICR, Quantidade Início de finalização de compra, Taxa de Conversão de checkout, Taxa de conversão geral.
 
