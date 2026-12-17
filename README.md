@@ -14,11 +14,13 @@ Skill e tarefas de gestão de tráfego com IA — o padrão que o Lucas Wisky ap
 | `docs/otimizacao.md` | Leitura diária, regra dos 20%, voltar 2 casas e a regra de pausa do CBO. |
 | `docs/war.md` | WAR — funil de conteúdo para negócio local: 2 fases, raio de geolocalização, verba 70/30, métricas e nomenclatura. |
 | `docs/funil-pao-com-ovo.md` | Funil Pão com Ovo — funil de conteúdo de 2 fases para perfil pequeno (menos de 5 mil seguidores), sem raio. |
+| `docs/funil-3-timmings.md` | Funil 3 Timmings — funil de conteúdo de 3 fases (atração, qualificação, conversão) para perfil estabelecido, verba 50/25/25 a partir de R$ 2.000/mês. |
 | `tarefas/checklist-subir-teste.md` | Checklist para subir um teste de criativo do zero. |
 | `tarefas/checklist-leitura-diaria.md` | Checklist da leitura diária das campanhas. |
 | `tarefas/checklist-otimizacao.md` | Checklist de otimização pós-teste. |
 | `tarefas/checklist-war.md` | Checklist para subir e operar o WAR (negócio local). |
 | `tarefas/checklist-funil-pao-com-ovo.md` | Checklist para subir e operar o Funil Pão com Ovo (perfil pequeno). |
+| `tarefas/checklist-funil-3-timmings.md` | Checklist para subir e operar o Funil 3 Timmings (3 fases). |
 | `tarefas/desafio-prospeccao.md` | Desafio de prospecção de 30 dias para fechar clientes de gestão de tráfego. |
 
 ## Como usar
