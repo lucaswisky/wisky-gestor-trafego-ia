@@ -10,17 +10,19 @@ Skill e tarefas de gestão de tráfego com IA — o padrão que o Lucas Wisky ap
 |---|---|
 | `SKILL.md` | A skill completa — a mesma que a Muse usa. Regras, nomenclatura, verba, configuração, copy, leitura e pós-teste. |
 | `docs/padrao-teste-criativo.md` | Padrão de teste de criativo ABO clássica e CBO Test, na íntegra. |
-| `docs/pre-escala.md` | Pré-escala e escala: o que está confirmado e o que não é fórmula fechada. |
 | `docs/otimizacao.md` | Leitura diária, regra dos 20%, voltar 2 casas e a regra de pausa do CBO. |
 | `docs/war.md` | WAR — funil de conteúdo para negócio local: 2 fases, raio de geolocalização, verba 70/30, métricas e nomenclatura. |
 | `docs/funil-pao-com-ovo.md` | Funil Pão com Ovo — funil de conteúdo de 2 fases para perfil pequeno (menos de 5 mil seguidores), sem raio. |
 | `docs/funil-3-timmings.md` | Funil 3 Timmings — funil de conteúdo de 3 fases (atração, qualificação, conversão) para perfil estabelecido, verba 50/25/25 a partir de R$ 2.000/mês. |
+| `docs/arsenal-de-escala.md` | Arsenal de Escala — venda direta de infoproduto: medalhas do teste (ouro/prata/bronze), pré-escala Triple One e 1>4>4+, teste comparativo, escalar dentro do teste, escala CBO500/CBO1000 por ângulos e os 18 tipos de ângulo. |
+| `docs/colunas-trafego-direto.md` | Colunas padrão de análise do tráfego direto: preset "Tráfego direto", 19 colunas e 5 métricas personalizadas. |
 | `tarefas/checklist-subir-teste.md` | Checklist para subir um teste de criativo do zero. |
 | `tarefas/checklist-leitura-diaria.md` | Checklist da leitura diária das campanhas. |
 | `tarefas/checklist-otimizacao.md` | Checklist de otimização pós-teste. |
 | `tarefas/checklist-war.md` | Checklist para subir e operar o WAR (negócio local). |
 | `tarefas/checklist-funil-pao-com-ovo.md` | Checklist para subir e operar o Funil Pão com Ovo (perfil pequeno). |
 | `tarefas/checklist-funil-3-timmings.md` | Checklist para subir e operar o Funil 3 Timmings (3 fases). |
+| `tarefas/checklist-arsenal-de-escala.md` | Checklist para operar o Arsenal de Escala (teste, pré-escala e escala de infoproduto). |
 | `tarefas/desafio-prospeccao.md` | Desafio de prospecção de 30 dias para fechar clientes de gestão de tráfego. |
 
 ## Como usar
