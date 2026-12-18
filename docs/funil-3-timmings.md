@@ -45,7 +45,7 @@
 - **Público:** como o perfil já tem audiência e conteúdo, pode manter **Advantage** — a Meta aprende com a audiência do próprio perfil e procura parecidos. Públicos de interesse também funcionam. Desde o Meta Andrômeda, a Meta segmenta mais pelo criativo/conteúdo do que pelo interesse declarado: no conteúdo precisa ficar claro o público e o que você resolve.
 - **Não incluir quem já segue o perfil** — a fase 1 é para gente nova.
 - **Nomenclatura:** a fase 1 fica com o **nome automático que a Meta gera**, sem padrão. O padrão de nomenclatura vale para as fases 2 e 3.
-- **Entrada no funil:** a pessoa **seguiu o perfil OU assistiu mais de 50%** do vídeo de atração. Um dos dois já a coloca na fase 2.
+- **Entrada no funil:** a pessoa **seguiu o perfil OU entrou em qualquer um dos públicos de visualização (25%, 50% ou 75%)** dos vídeos de atração. Um dos dois já a coloca na fase 2.
 - Seguidor é "egométrica", mas funciona como pequenas vitórias para o cliente: ganhar 500 seguidores é percebido como progresso todos os dias, mesmo antes de vender mais. Por isso a atração é campanha de ganhar seguidor.
 
 ## 5. Públicos personalizados — o mecanismo que amarra o funil
@@ -53,15 +53,16 @@
 - **Regra central: quem vê o topo vê o meio e o fundo; quem não viu o topo não pode ver o fundo.** Isso se faz com públicos personalizados no Gerenciador de Anúncios.
 - **Encadeamento das três fases:**
   - **Atração:** público frio geral.
-  - **Qualificação:** seguidores + video view 50% dos conteúdos de atração.
-  - **Conversão:** só quem assistiu **50% ou mais dos vídeos de qualificação**.
+  - **Qualificação:** seguidores + os três públicos de visualização juntos (25%, 50% e 75% — o público de fase um) dos conteúdos de atração.
+  - **Conversão:** o **público de fase dois** — as pessoas que visualizaram todos os vídeos de fase 2, de forma orgânica ou através de tráfego pago, e que se tornaram um público que vai receber anúncios de fase 3, que é conversão.
 - Erro a evitar: inverter a ordem — proposta de conversão para quem nunca te viu, ou conteúdo de topo de funil para quem já acompanha e já comprou.
 - **Majoritariamente público personalizado.** Público semelhante (lookalike) está praticamente obsoleto pós-Andrômeda. Público salvo, quase nunca.
 - **Formatos e nomes padrão:**
   1. **Perfil do Instagram** — "pessoas que estão seguindo essa conta profissional" (não "que interagiram"). Nome padrão: **`seguidores IG`** (para não confundir quando há vários perfis na mesma BM).
-  2. **Vídeo (video view)** — selecionar os vídeos-base de cada fase. Critérios padrão: **50%** (visualizadores com engajamento), **75%** (alto engajamento) e **3 segundos / todos os visualizadores**. Nome padrão: **`video view 50% DD/MM/AA`** (critério + data do post; idem para 75% e 3s).
-  3. **Lista de clientes** — raro. Ex.: quem já tem base de clientes: exportar o CSV e subir como público de clientes.
-- **Rotina de atualização: 1 a 3 vezes por semana** (1–2 no normal; 3 se o fluxo de conteúdo for muito grande), para os posts novos entrarem nos públicos de cada fase. É tarefa de rotina da IA — estipular o horário (ex.: todo dia às 8h, adicionar os vídeos novos do projeto).
+  2. **Vídeo (video view) — público de fase um:** são **três públicos de visualização** — **25%**, **50%** e **75%** — criados **a primeira vez** sobre **todos os vídeos de fase 1 ou atração, orgânicos e pagos**; juntos com o público que virou seguidor, são o **"público de fase um"** — nas palavras do Lucas (18/12/2026): **o público que visualizou os vídeos de fase 1 e o público que virou seguidor; esse público criado lá vai receber anúncio de fase 2** —, que existe **pura e exclusivamente para deixar a fase 2 pronta, com público suficiente para receber o anúncio da fase 2**. No conjunto da fase 2 entram **os três públicos juntos (25%, 50% e 75%), junto dos seguidores**. **Público de fase dois são as pessoas que visualizaram todos os vídeos de fase 2, de forma orgânica ou através de tráfego pago, e que se tornaram um público que vai receber anúncios de fase 3, que é conversão.** É esse o público da conversão.
+  3. **Engajamento:** criar e **atualizar semanalmente** os cinco públicos de **envolvimento todos** — **7 dias**, **15 dias**, **30 dias**, **60 dias** e **90 dias** — e pronto. É criar e manter atualizados; não há uso definido deles nos conjuntos, e isso não muda a análise da fase 2, que continua pura e exclusivamente por video view (ver `docs/analise-3-timmings.md`).
+  4. **Lista de clientes** — raro. Ex.: quem já tem base de clientes: exportar o CSV e subir como público de clientes.
+- **Rotina de atualização:** **duas vezes por semana**, nutrir os três públicos de visualização **dentro do Gerenciador de Anúncios** com os novos vídeos que rodaram no anúncio (pagos) e os postados no orgânico, incluindo os conteúdos novos da rotação; os cinco públicos de engajamento, **atualizar semanalmente**. **Acima de R$ 5.000/mês de investimento:** atualizar **todos os públicos, tanto de fase 1 quanto de fase 2, pelo menos 2 a 3 vezes por semana** (Lucas, 18/12/2026). Abaixo disso, mantém a rotina acima. É tarefa de rotina da IA — e neste funil, com três campanhas rodando, **muita atenção em cumprir as demandas de geração de relatório e de atualização dos públicos**.
 - **Um perfil por conta de anúncios, nunca mais de um** (regra de ouro do `SKILL.md`): a conta ganha inteligência conforme anuncia e misturar perfis cruza os aprendizados. Na mesma BM pode haver vários perfis. **Exceção:** aquecimento de conta pode usar perfis diferentes, com verba baixa e por um tempo; depois do aquecimento, não voltar naquele perfil.
 - **Hack para humano** (se é a IA que está operando, não usar): com muitos vídeos selecionados, clicar 3–4 vezes seguidas e rápido no botão "criar público" — um bug da Meta duplica o público mantendo os vídeos; aí é só mudar o critério em cada cópia.
 
@@ -84,7 +85,7 @@
 - **Local da conversão: no anúncio** (não destino de mensagem). O objetivo não é vender nesta etapa, é a pessoa ficar no anúncio assistindo.
 - **Tipo de engajamento: reprodução do vídeo. Meta de desempenho: maximizar as visualizações por ThruPlay** (não reproduções contínuas de 2 segundos). Queremos quem tem comportamento de assistir mais tempo, porque vai assistir mais vezes.
 - **Não mexer:** estratégia de lance, criativo dinâmico, direcionamento detalhado, posicionamentos (do conjunto e do anúncio), eventos no site.
-- **Público: desativar o Advantage+** e usar público personalizado, pela opção **"alcançar um público limitado"**. Público da fase 2: **seguidores + video view 50%** dos conteúdos de atração, **desmarcando "usar como sugestão"** (se usar como sugestão, a Meta expande para todo mundo).
+- **Público: desativar o Advantage+** e usar público personalizado, pela opção **"alcançar um público limitado"**. Público da fase 2: **seguidores + os três públicos de visualização juntos (25%, 50% e 75% — o público de fase um)** dos conteúdos de atração, **desmarcando "usar como sugestão"** (se usar como sugestão, a Meta expande para todo mundo).
 - **Estrutura:** duplicar o conjunto pela quantidade de conteúdos, **1 anúncio por conjunto**, renomeando cada conjunto, com verba diária por conjunto.
 - **Anúncio:** página do Facebook + Instagram (+ Threads se tiver cadastrado); WhatsApp da página. **Post existente** quando se sabe qual conteúdo é qual — o engajamento do tráfego aparece no orgânico. Se não cuida da postagem do cliente ou não sabe qual é qual: **subir o anúncio do zero**.
 - **Botão:** **"ver detalhes"** com a URL do próprio perfil (quem só viu a fase 1 e não seguiu pode seguir agora). Alternativa válida: **sem botão** (video view puro). Mandar para página ou outro link já é arriscar mais.
@@ -102,7 +103,7 @@
 ### A campanha (Gerenciador de Anúncios)
 
 - **Objetivo da campanha: Leads** (não Engajamento — Engajamento é só na qualificação). Na conversão a pessoa já está no timming de comprar, então a campanha otimiza para lead no destino escolhido. Mantém o resto do padrão: **ABO nunca CBO**, compartilhamento de orçamento desligado, 1 anúncio por conjunto.
-- **Público: desativar o Advantage+**, "alcançar um público limitado", **só quem assistiu 50% ou mais dos vídeos de qualificação**, "usar como sugestão" desmarcado. Quem não passou pela qualificação não vê a conversão.
+- **Público: desativar o Advantage+**, "alcançar um público limitado", **o público de fase dois** (quem visualizou todos os vídeos de fase 2, de forma orgânica ou através de tráfego pago), "usar como sugestão" desmarcado. Quem não passou pela qualificação não vê a conversão.
 - **Destino da conversão** (conforme a oferta):
   1. **Página de vendas**, com **UTM** no padrão da seção 7 do `SKILL.md`;
   2. **WhatsApp**;
@@ -113,8 +114,8 @@
 
 - **Custo por seguidor:**
   - **R$ 1,00** = bom (melhor cenário). Abaixo de R$ 1: perfeito.
-  - **R$ 1,20–1,50:** ainda legal (depende do perfil e do tamanho do público).
-  - **Acima de R$ 2,00: trocar o criativo/conteúdos.**
+  - **No máximo R$ 1,50** (depende do perfil e do tamanho do público).
+  - **Passou de R$ 1,50: já troca o criativo/conteúdos** — não espera chegar a R$ 2.
 - **CTR da atração abaixo de 3–4% = criativo ruim.** É assim que se sabe que o problema é o conteúdo, e não um público restrito.
 - **Conversão de seguidor** (visitas no perfil que viram seguidores):
   - **Ideal: 50%.** **30–50%: ok.** **Abaixo de 30%: ruim.**
@@ -127,7 +128,7 @@
   - Qualificação: **3 novos por semana** (12 a 20 no mês).
   - Conversão: **3 a 5 conteúdos, troca semanal**, rodando 2 semanas do mês (mês todo só com verba acima de R$ 5.000/mês).
   - Lógica: sequência de conteúdos que a pessoa é "obrigada" a ver; marketing de repetição cria memória.
-- **Relatório diário** (pelo menos 1x/dia; 2–4 conforme a verba), num canal específico do cliente: investido, CTR (%), custo por clique, visitas no perfil, seguidores ganhos, custo por seguidor e, opcionalmente, quantas pessoas assistiram pelo menos 50% do vídeo. A ideia é acompanhar sem abrir o Gerenciador de Anúncios.
+- **Análise e relatórios:** a leitura das fases 1 e 2 é exatamente igual à do WAR / Pão com Ovo; a fase 3 tem métricas de conversão próprias (**resultado; custo por resultado; investimento; conversão** — taxa de conversão do clique para o resultado; **hook rate; CTR**). Volume mínimo de **5.000 impressões** (mínimo do mínimo do mínimo), rotação semanal protegendo o garanhão e **novos criativos toda semana** — as três campanhas muitas vezes rodam simultaneamente, ou pelo menos duas, e **volume de gravação é critério extremamente importante**. **Relatório uma vez por dia** (fecha o dia à meia-noite, entrega às 6h do dia seguinte) e **semanal em PDF toda segunda-feira**, num canal/chat por projeto. Regra completa em `docs/analise-3-timmings.md`; colunas em `docs/colunas-3-timmings.md`.
 
 ## 9. Nomenclatura
 
@@ -137,13 +138,13 @@ As chaves são as mesmas do tráfego direto; muda o conteúdo da chave. **Fase 1
 `{VD|IMG|CAR} [3 Timmings - ABO 1>NN>1] [QUALIFICAÇÃO] - {DD/MM/AA}`
 
 **Qualificação — conjunto:**
-`{VD|IMG|CAR} [{NN} - SEGUIDORES + VV50] [ABO - 1>NN>1] - {DD/MM/AA}`
+`{VD|IMG|CAR} [{NN} - SEGUIDORES + VV25/50/75] [ABO - 1>NN>1] - {DD/MM/AA}`
 
 **Conversão — campanha:**
 `{VD|IMG|CAR} [3 Timmings - ABO 1>NN>1] [CONVERSÃO] - {DD/MM/AA}`
 
 **Conversão — conjunto:**
-`{VD|IMG|CAR} [{NN} - VV50 QUALIFICAÇÃO] [ABO - 1>NN>1] - {DD/MM/AA}`
+`{VD|IMG|CAR} [{NN} - PÚBLICO DE FASE DOIS] [ABO - 1>NN>1] - {DD/MM/AA}`
 
 **Anúncio (qualificação e conversão):**
 `{NN} - {nome do conteúdo} [ABO 1>NN>1 - QUALIFICAÇÃO] - {DD/MM/AA}`
@@ -162,12 +163,12 @@ Perfil com 20 mil seguidores, verba R$ 2.000/mês, subida em 05/01/27:
 - **Fase 1 (Business Suite):** R$ 1.000/mês (50%) turbinando conteúdo de atração pura que mais trouxe seguidores. Objetivo "Atraia mais visitas e seguidores para a página", Advantage, excluindo quem já segue.
 - **Fase 2 (Gerenciador):** R$ 500/mês (25%), 3 conteúdos → R$ 16,66/dia ÷ 3 conjuntos ≈ **R$ 5,55/dia por conjunto**.
   - **Campanha:** `VD [3 Timmings - ABO 1>03>1] [QUALIFICAÇÃO] - 05/01/27`
-  - **Conjuntos (01 a 03):** `VD [01 - SEGUIDORES + VV50] [ABO - 1>03>1] - 05/01/27`
-  - Objetivo Engajamento, ABO sem compartilhamento, ThruPlay, público seguidores + video view 50% da atração, sem Advantage+ e sem "usar como sugestão", botão "ver detalhes" para o perfil.
+  - **Conjuntos (01 a 03):** `VD [01 - SEGUIDORES + VV25/50/75] [ABO - 1>03>1] - 05/01/27`
+  - Objetivo Engajamento, ABO sem compartilhamento, ThruPlay, público seguidores + os três públicos de visualização juntos (25%, 50% e 75% — o público de fase um) da atração, sem Advantage+ e sem "usar como sugestão", botão "ver detalhes" para o perfil.
 - **Fase 3 (Gerenciador):** R$ 500/mês (25%) concentrados em **2 semanas**, 3 conteúdos → R$ 35,71/dia ÷ 3 conjuntos ≈ **R$ 11,90/dia por conjunto**.
   - **Campanha:** `CAR [3 Timmings - ABO 1>03>1] [CONVERSÃO] - 05/01/27`
-  - **Conjuntos (01 a 03):** `CAR [01 - VV50 QUALIFICAÇÃO] [ABO - 1>03>1] - 05/01/27`
-  - Objetivo **Leads**; público só video view 50% da qualificação; destino página de vendas com UTM.
+  - **Conjuntos (01 a 03):** `CAR [01 - PÚBLICO DE FASE DOIS] [ABO - 1>03>1] - 05/01/27`
+  - Objetivo **Leads**; público de fase dois (quem visualizou os vídeos de fase 2, orgânico e pago); destino página de vendas com UTM.
 - **Leitura:** custo por seguidor alvo R$ 1; se a verba passar de R$ 5.000/mês, a conversão passa a rodar todas as semanas.
 
 ## 11. O que a IA nunca faz neste formato

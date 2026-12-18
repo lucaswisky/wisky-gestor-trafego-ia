@@ -28,9 +28,10 @@ Use antes de criar qualquer coisa na conta. Não pule passo. Regra completa em `
 ## Públicos personalizados
 
 - [ ] `seguidores IG` criado ("pessoas que estão seguindo essa conta profissional")
-- [ ] `video view 50% DD/MM/AA` dos vídeos de atração (público da qualificação, junto com seguidores)
-- [ ] `video view 50% DD/MM/AA` dos vídeos de qualificação (público da conversão, só ele)
-- [ ] Rotina de atualização estipulada: 1 a 3x por semana, posts novos entram nos públicos de cada fase
+- [ ] **Três públicos de visualização (25%, 50% e 75%)** criados a primeira vez sobre todos os vídeos de atração, orgânicos e pagos — juntos com quem virou seguidor, o "público de fase um" — o público que visualizou os vídeos de fase 1 e o público que virou seguidor, que vai receber anúncio de fase 2 (no conjunto da fase 2 entram os três juntos, junto dos seguidores)
+- [ ] **Público de fase dois** criado — as pessoas que visualizaram todos os vídeos de fase 2, de forma orgânica ou através de tráfego pago, que vão receber anúncios de fase 3/conversão (público da conversão, só ele)
+- [ ] **Cinco públicos de engajamento** criados — envolvimento **todos**: **7, 15, 30, 60 e 90 dias**, e pronto (criar e manter atualizados, sem uso definido nos conjuntos)
+- [ ] Rotina de atualização estipulada: visualização **2x/semana** no Gerenciador (vídeos novos pagos e orgânicos), engajamento **semanal**; **acima de R$ 5.000/mês, todos os públicos de fase 1 e fase 2 pelo menos 2 a 3x/semana**
 
 ## Fase 2 — qualificação (Gerenciador de Anúncios)
 
@@ -38,7 +39,7 @@ Use antes de criar qualquer coisa na conta. Não pule passo. Regra completa em `
 - [ ] Objetivo Engajamento, campanha manual, local da conversão no anúncio
 - [ ] ABO, nunca CBO; compartilhamento de orçamento desligado
 - [ ] Reprodução do vídeo, meta ThruPlay (não 2 segundos)
-- [ ] Público: seguidores + video view 50% da atração, Advantage+ DESATIVADO, "alcançar um público limitado", "usar como sugestão" desmarcado
+- [ ] Público: seguidores + os três públicos de visualização juntos (25%, 50% e 75% — o público de fase um) da atração, Advantage+ DESATIVADO, "alcançar um público limitado", "usar como sugestão" desmarcado
 - [ ] 1 anúncio por conjunto, 3 a 5 conteúdos, verba = 25% da verba mensal (mínimo 1 dólar/dia por conjunto)
 - [ ] Nomes no padrão: `[3 Timmings - ABO 1>NN>1] [QUALIFICAÇÃO] - DD/MM/AA`, dois dígitos sempre
 - [ ] Post existente (se sabe qual é qual) ou anúncio do zero; botão "ver detalhes" para o perfil, ou sem botão
@@ -47,9 +48,9 @@ Use antes de criar qualquer coisa na conta. Não pule passo. Regra completa em `
 
 - [ ] Conteúdo: oferta na lata (preço pode ou não aparecer), estrutura AIDA ou PAS, carrossel preferido
 - [ ] **Objetivo Leads** (não Engajamento), ABO nunca CBO, compartilhamento desligado, 1 anúncio por conjunto, 3 a 5 conteúdos
-- [ ] Público: só video view 50% da qualificação, Advantage+ DESATIVADO, "usar como sugestão" desmarcado
+- [ ] Público: só o público de fase dois (visualizou os vídeos de fase 2, orgânico e pago), Advantage+ DESATIVADO, "usar como sugestão" desmarcado
 - [ ] Verba = 25% da verba mensal, concentrada em 2 semanas (mês todo só acima de R$ 5.000/mês)
-- [ ] Nomes no padrão: `[3 Timmings - ABO 1>NN>1] [CONVERSÃO] - DD/MM/AA`, conjunto `[NN - VV50 QUALIFICAÇÃO]`
+- [ ] Nomes no padrão: `[3 Timmings - ABO 1>NN>1] [CONVERSÃO] - DD/MM/AA`, conjunto `[NN - PÚBLICO DE FASE DOIS]`
 - [ ] Destino definido: página de vendas com UTM, WhatsApp, palavra-chave nos comentários ou página de autoridade com botão de WhatsApp (com trackeamento, se possível)
 
 ## Antes de publicar
@@ -59,7 +60,8 @@ Use antes de criar qualquer coisa na conta. Não pule passo. Regra completa em `
 
 ## Rotina semanal
 
+- [ ] **Novos criativos toda semana** — atração, qualificação e conversão muitas vezes rodam simultaneamente (as três, ou pelo menos duas); **volume de gravação é critério extremamente importante**
 - [ ] Trocar criativos: atração 2/semana (garanhão abaixo de R$ 1/seguidor fica ligado), qualificação 3 novos/semana, conversão troca semanal nas semanas em que roda
-- [ ] Atualizar públicos personalizados de cada fase com os posts novos
-- [ ] Ler métricas: custo por seguidor (R$ 1 bom; acima de R$ 2 troca o criativo), CTR da atração (abaixo de 3–4% = criativo ruim), conversão de seguidor (ideal 50%; abaixo de 30% = desalinhamento criativo × perfil); CPM alto na conversão é esperado
-- [ ] Relatório diário no canal do cliente: investido, CTR, custo por clique, visitas no perfil, seguidores ganhos, custo por seguidor
+- [ ] Atualizar públicos: visualização 2x/semana e engajamento semanal (acima de R$ 5.000/mês: todos os públicos de fase 1 e fase 2 pelo menos 2 a 3x/semana) — **muita atenção em cumprir as demandas de relatório e de atualização dos públicos**
+- [ ] Ler métricas na ordem do funil (regra em `docs/analise-3-timmings.md`, colunas em `docs/colunas-3-timmings.md`): volume mínimo 5.000 impressões; custo por seguidor (R$ 1 bom, no máximo R$ 1,50 — passou, já troca), CTR (abaixo de 3–4% = criativo ruim), conversão de seguidor (ideal 50%; abaixo de 30% = desalinhamento); fase 2 só video view; fase 3 por resultado/custo por resultado/investimento/conversão do clique/hook rate/CTR; CPM alto na conversão é esperado
+- [ ] Relatório **uma vez por dia** no chat do projeto (fecha à meia-noite, entrega às 6h do dia seguinte) e **semanal em PDF toda segunda-feira**

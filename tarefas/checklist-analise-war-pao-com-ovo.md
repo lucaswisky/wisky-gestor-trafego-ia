@@ -34,7 +34,7 @@ Use na leitura diária/semanal dos funis de conteúdo de 2 fases. Não pule pass
 - [ ] Trocar criativos **toda semana** quando possível: **atração 2 novos/semana, qualificação 3 novos/semana**
 - [ ] **"Garanhão" protegido**: conteúdo com seguidor **abaixo de R$ 1** fica ligado direto — não pausar para testar novo enquanto ele entrega
 - [ ] Troca por desempenho só com volume mínimo (5.000 impressões) e pelo teto (custo por seguidor acima de R$ 1,50 na atração)
-- [ ] **Nutrir os três públicos de visualização (25%, 50% e 75%) 2x/semana** no **Gerenciador de Anúncios** — criados a primeira vez sobre todos os vídeos de fase 1/atração (orgânicos e pagos), juntos são o "público de fase um", só para deixar a fase 2 pronta com público suficiente — no conjunto da fase 2 entram os três juntos, junto dos seguidores; os novos vídeos pagos e orgânicos, incluindo os conteúdos novos da rotação, entram neles
+- [ ] **Nutrir os três públicos de visualização (25%, 50% e 75%) 2x/semana** no **Gerenciador de Anúncios** — criados a primeira vez sobre todos os vídeos de fase 1/atração (orgânicos e pagos), juntos com quem virou seguidor são o "público de fase um" — o público que visualizou os vídeos de fase 1 e o público que virou seguidor, que vai receber anúncio de fase 2 — no conjunto da fase 2 entram os três juntos, junto dos seguidores; os novos vídeos pagos e orgânicos, incluindo os conteúdos novos da rotação, entram neles
 - [ ] **Criar e atualizar semanalmente os cinco públicos de engajamento** — envolvimento **todos**: **7, 15, 30, 60 e 90 dias**, e pronto (válido para WAR e Pão com Ovo; criar e manter atualizados, sem uso definido no conjunto da fase 2)
 
 ## Relatórios que a IA envia (modelo no doc, seção 6)

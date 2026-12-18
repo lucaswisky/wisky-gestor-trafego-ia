@@ -23,7 +23,7 @@ Use antes de criar qualquer coisa na conta. Não pule passo. Regra completa em `
 ## Públicos personalizados
 
 - [ ] `seguidores IG` criado ("pessoas que estão seguindo essa conta profissional")
-- [ ] **Três públicos de visualização** criados a primeira vez — **25%**, **50%** e **75%** — sobre **todos os vídeos de fase 1/atração, orgânicos e pagos** (juntos, o "público de fase um"), só para deixar a fase 2 pronta com público suficiente
+- [ ] **Três públicos de visualização** criados a primeira vez — **25%**, **50%** e **75%** — sobre **todos os vídeos de fase 1/atração, orgânicos e pagos** (juntos, o "público de fase um" — o público que visualizou os vídeos de fase 1 e o público que virou seguidor, que vai receber anúncio de fase 2), só para deixar a fase 2 pronta com público suficiente
 - [ ] Rotina de nutrição estipulada: **nutrir os três públicos de visualização 2x/semana** no Gerenciador de Anúncios, com os novos vídeos que rodaram no anúncio (pagos) e os postados no orgânico
 - [ ] **Cinco públicos de engajamento criados** — envolvimento **todos**: **7, 15, 30, 60 e 90 dias** (são esses cinco, e pronto)
 - [ ] Rotina estipulada: **atualizar os públicos de engajamento semanalmente** no Gerenciador de Anúncios

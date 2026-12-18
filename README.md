@@ -16,6 +16,8 @@ Skill e tarefas de gestão de tráfego com IA — o padrão que o Lucas Wisky ap
 | `docs/analise-war-pao-com-ovo.md` | Análise WAR + Pão com Ovo — métricas na ordem do funil, benchmarks, volume mínimo de 5.000 impressões, rotação semanal e relatórios (diário 1x/dia + semanal em PDF). |
 | `docs/colunas-war-pao-com-ovo.md` | Colunas padrão de análise do WAR / Pão com Ovo: preset "WAR / Pão com Ovo", 21 colunas e 10 métricas personalizadas. |
 | `docs/funil-3-timmings.md` | Funil 3 Timmings — funil de conteúdo de 3 fases (atração, qualificação, conversão) para perfil estabelecido, verba 50/25/25 a partir de R$ 2.000/mês. |
+| `docs/analise-3-timmings.md` | Análise Funil 3 Timmings — fases 1 e 2 iguais ao WAR / Pão com Ovo, fase 3 por custo por resultado e conversão do clique, volume mínimo de 5.000 impressões, rotação semanal e relatórios (diário 1x/dia + semanal em PDF). |
+| `docs/colunas-3-timmings.md` | Colunas padrão de análise do 3 Timmings: preset "3 Timmings", 25 colunas e 11 métricas personalizadas. |
 | `docs/arsenal-de-escala.md` | Arsenal de Escala — venda direta de infoproduto: medalhas do teste (ouro/prata/bronze), pré-escala Triple One e 1>4>4+, teste comparativo, escalar dentro do teste, escala CBO500/CBO1000 por ângulos e os 18 tipos de ângulo. |
 | `docs/colunas-trafego-direto.md` | Colunas padrão de análise do tráfego direto: preset "Tráfego direto", 19 colunas e 5 métricas personalizadas. |
 | `tarefas/checklist-subir-teste.md` | Checklist para subir um teste de criativo do zero. |
@@ -25,6 +27,7 @@ Skill e tarefas de gestão de tráfego com IA — o padrão que o Lucas Wisky ap
 | `tarefas/checklist-funil-pao-com-ovo.md` | Checklist para subir e operar o Funil Pão com Ovo (perfil pequeno). |
 | `tarefas/checklist-analise-war-pao-com-ovo.md` | Checklist da análise WAR + Pão com Ovo (leitura das fases, rotação e relatórios). |
 | `tarefas/checklist-funil-3-timmings.md` | Checklist para subir e operar o Funil 3 Timmings (3 fases). |
+| `tarefas/checklist-analise-3-timmings.md` | Checklist da análise do Funil 3 Timmings (leitura das três fases, rotação, públicos e relatórios). |
 | `tarefas/checklist-arsenal-de-escala.md` | Checklist para operar o Arsenal de Escala (teste, pré-escala e escala de infoproduto). |
 | `tarefas/desafio-prospeccao.md` | Desafio de prospecção de 30 dias para fechar clientes de gestão de tráfego. |
 
