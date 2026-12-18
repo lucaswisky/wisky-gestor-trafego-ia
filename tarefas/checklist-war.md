@@ -24,15 +24,17 @@ Use antes de criar qualquer coisa na conta. Não pule passo. Regra completa em `
 ## Públicos personalizados
 
 - [ ] `seguidores IG` criado ("pessoas que estão seguindo essa conta profissional")
-- [ ] `video view 50% DD/MM/AA` criado com os vídeos da fase 1 (e 75% / 3s se for usar)
-- [ ] Rotina de atualização estipulada: 1 a 3x por semana, posts novos entram nos públicos
+- [ ] **Três públicos de visualização** criados a primeira vez — **25%**, **50%** e **75%** — sobre **todos os vídeos de fase 1/atração, orgânicos e pagos** (juntos, o "público de fase um"), só para deixar a fase 2 pronta com público suficiente
+- [ ] Rotina de nutrição estipulada: **nutrir os três públicos de visualização 2x/semana** no Gerenciador de Anúncios, com os novos vídeos que rodaram no anúncio (pagos) e os postados no orgânico
+- [ ] **Cinco públicos de engajamento criados** — envolvimento **todos**: **7, 15, 30, 60 e 90 dias** (são esses cinco, e pronto)
+- [ ] Rotina estipulada: **atualizar os públicos de engajamento semanalmente** no Gerenciador de Anúncios
 
 ## Fase 2 — qualificação (Gerenciador de Anúncios)
 
 - [ ] Objetivo Engajamento, campanha manual, local da conversão no anúncio
 - [ ] ABO, nunca CBO; compartilhamento de orçamento desligado
 - [ ] Reprodução do vídeo, meta ThruPlay (não 2 segundos)
-- [ ] Público: seguidores + video view 50%, Advantage+ DESATIVADO, "alcançar um público limitado", "usar como sugestão" desmarcado
+- [ ] Público: seguidores + os três públicos de visualização juntos (25%, 50% e 75% — o público de fase um), Advantage+ DESATIVADO, "alcançar um público limitado", "usar como sugestão" desmarcado
 - [ ] 1 anúncio por conjunto, conjuntos duplicados pela quantidade de conteúdos (3 a 5)
 - [ ] Verba = 30% da verba mensal, dividida pelos conjuntos (mínimo 1 dólar/dia por conjunto)
 - [ ] Nomes no padrão: `[WAR - ABO 1>NN>1] [QUALIFICAÇÃO] [RAIO XKM] - DD/MM/AA`, dois dígitos sempre
@@ -49,6 +51,7 @@ Use antes de criar qualquer coisa na conta. Não pule passo. Regra completa em `
 
 - [ ] Trocar criativos: atração 2/semana, qualificação 3/semana (garanhão abaixo de R$ 1/seguidor fica ligado)
 - [ ] Atualizar públicos personalizados com os posts novos
-- [ ] Ler métricas: custo por seguidor (R$ 1 bom; acima de R$ 2 troca o criativo), CTR da atração (abaixo de 3–4% = criativo ruim), conversão de seguidor (ideal 50%; abaixo de 30% = desalinhamento criativo × perfil)
+- [ ] Atualizar os **públicos de engajamento** (envolvimento todos: 7, 15, 30, 60 e 90 dias) — rotina semanal
+- [ ] Ler métricas: custo por seguidor (R$ 1 bom; no máximo R$ 1,50 — passou disso, já troca o criativo; análise completa em `docs/analise-war-pao-com-ovo.md`), CTR da atração (abaixo de 3–4% = criativo ruim), conversão de seguidor (ideal 50%; abaixo de 30% = desalinhamento criativo × perfil)
 - [ ] Frequência da atração passou de 3–4? Aumentar o raio em 1 km (e atualizar o nome da campanha)
-- [ ] Relatório diário no canal do cliente: investido, CTR, custo por clique, visitas no perfil, seguidores ganhos, custo por seguidor
+- [ ] Relatório diário uma vez por dia no chat do projeto (fecha à meia-noite, entrega às 6h do dia seguinte) + semanal em PDF na segunda-feira — layout e cadência em `docs/analise-war-pao-com-ovo.md`, seção 6; checklist da análise em `tarefas/checklist-analise-war-pao-com-ovo.md`
